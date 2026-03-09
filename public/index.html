@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liberty Madison — Tech · Press · PropTech</title>
+  <meta name="description" content="Liberty Madison (@libertymadison) — #ThatTechGirl, dubbed the Oprah of Silicon Valley. Tech journalist, founder of Podcast Press Association & The Proptech House.">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <meta property="og:title" content="Liberty Madison — Tech · Press · PropTech">
+  <meta property="og:description" content="Liberty Madison (@libertymadison) — #ThatTechGirl, dubbed the Oprah of Silicon Valley. Tech journalist, founder of Podcast Press Association & The Proptech House.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="Liberty Madison — Tech · Press · PropTech">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Liberty Madison — Tech · Press · PropTech">
+  <meta name="twitter:description" content="#ThatTechGirl — tech journalist, founder of Podcast Press Association & The Proptech House. Black Tech Royalty.">
+  <meta name="twitter:image" content="images/og-image.png">
+
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader__icon">🎙️</div>
+    <div class="loader__text">LIBERTY MADISON</div>
+    <div class="loader__bar"><div class="loader__fill"></div></div>
+  </div>
+
+  <!-- Audio -->
+  <audio id="theme-song" preload="auto" loop>
+    <source src="audio/Tech_Twang_2026-03-09T165256.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Mute Button -->
+  <button id="mute-toggle" class="mute-btn" aria-label="Mute/Unmute music" title="Toggle Music">
+    <span class="mute-icon">🎙️</span>
+  </button>
+
+  <!-- Music Prompt -->
+  <div id="music-prompt" class="music-prompt hidden">
+    <div class="music-prompt-content">
+      <div class="music-prompt-icon">🎙️</div>
+      <p>tap to enable the soundtrack</p>
+      <button id="enable-music-btn" class="enable-music-btn">PLAY MUSIC</button>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__icon">🎙️</span>
+        <span class="nav__name">LM</span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#explore" class="nav__link">Explore</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#connect" class="nav__link">Connect</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__inner">
+      <a href="#explore" class="mobile-menu__link" data-index="01">Explore</a>
+      <a href="#about" class="mobile-menu__link" data-index="02">About</a>
+      <a href="#connect" class="mobile-menu__link" data-index="03">Connect</a>
+      <div class="mobile-menu__socials">
+        <a href="https://instagram.com/libertymadison" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/libertymadison" target="_blank" rel="noopener" aria-label="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://youtube.com/LibertyMadison" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://linkedin.com/in/libertymadison" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://tiktok.com/@libertymadison" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+        <div class="hero__grain"></div>
+      </div>
+      <div class="hero__content">
+        <div class="hero__split">
+          <div class="hero__text">
+            <div class="hero__icon reveal" data-delay="0.3">🎙️</div>
+            <h1 class="hero__title">
+              <span class="hero__line reveal" data-delay="0.5">LIBERTY</span>
+              <span class="hero__line hero__line--accent reveal" data-delay="0.7">MADISON</span>
+            </h1>
+            <p class="hero__tagline reveal" data-delay="0.9">Tech&ensp;&middot;&ensp;Press&ensp;&middot;&ensp;PropTech</p>
+            <div class="hero__cta reveal" data-delay="1.1">
+              <a href="#explore" class="btn btn--primary">Explore My World</a>
+            </div>
+          </div>
+          <div class="hero__image reveal" data-delay="0.6">
+            <div class="hero__image-glow"></div>
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/hero-cutout-mobile.png">
+              <img src="images/hero-cutout.png" alt="Liberty Madison" class="hero__portrait" loading="eager">
+            </picture>
+          </div>
+        </div>
+        <div class="hero__stats reveal" data-delay="1.3">
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="15000">0</span>
+            <span class="hero__stat-label">Community</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="6">0</span><span class="hero__stat-suffix">+</span>
+            <span class="hero__stat-label">Platforms</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-icon">🎙️</span>
+            <span class="hero__stat-label">Tech Royalty</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll reveal" data-delay="1.5">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- EXPLORE -->
+    <section class="explore" id="explore">
+      <div class="section__container">
+        <div class="section__header">
+          <span class="section__number reveal">01</span>
+          <h2 class="section__title reveal">Explore</h2>
+          <p class="section__subtitle reveal">Tech, press, and everything in between.</p>
+        </div>
+        <div class="explore__grid">
+
+          <a href="https://podcastpress.org/" target="_blank" rel="noopener" class="link-card link-card--featured reveal">
+            <div class="link-card__glow"></div>
+            <div class="link-card__icon"><i class="fas fa-podcast"></i></div>
+            <div class="link-card__content">
+              <h3 class="link-card__title">Podcast Press Association</h3>
+              <p class="link-card__desc">Press training and credentials for podcasters</p>
+            </div>
+            <div class="link-card__arrow"><i class="fas fa-arrow-right"></i></div>
+          </a>
+
+          <a href="https://libertymadison.com/proptech-house/" target="_blank" rel="noopener" class="link-card link-card--featured reveal">
+            <div class="link-card__glow"></div>
+            <div class="link-card__icon"><i class="fas fa-house-signal"></i></div>
+            <div class="link-card__content">
+              <h3 class="link-card__title">The Proptech House</h3>
+              <p class="link-card__desc">First PropTech event at SXSW</p>
+            </div>
+            <div class="link-card__arrow"><i class="fas fa-arrow-right"></i></div>
+          </a>
+
+          <a href="https://libertymadison.com/culture-house/" target="_blank" rel="noopener" class="link-card link-card--featured reveal">
+            <div class="link-card__glow"></div>
+            <div class="link-card__icon"><i class="fas fa-champagne-glasses"></i></div>
+            <div class="link-card__content">
+              <h3 class="link-card__title">Culture House</h3>
+              <p class="link-card__desc">Tech event hosting and curation</p>
+            </div>
+            <div class="link-card__arrow"><i class="fas fa-arrow-right"></i></div>
+          </a>
+
+          <a href="https://libertymadison.com/speaking/" target="_blank" rel="noopener" class="link-card link-card--featured reveal">
+            <div class="link-card__glow"></div>
+            <div class="link-card__icon"><i class="fas fa-microphone-lines"></i></div>
+            <div class="link-card__content">
+              <h3 class="link-card__title">Book Liberty</h3>
+              <p class="link-card__desc">Tech journalism, hosting, keynote speaking</p>
+            </div>
+            <div class="link-card__arrow"><i class="fas fa-arrow-right"></i></div>
+          </a>
+
+          <a href="https://libertymadison.com/line-dancing/" target="_blank" rel="noopener" class="link-card reveal">
+            <div class="link-card__icon"><i class="fas fa-music"></i></div>
+            <div class="link-card__content">
+              <h3 class="link-card__title">Line Dancing Classes</h3>
+              <p class="link-card__desc">Silicon Valley's favorite country music experience</p>
+            </div>
+            <div class="link-card__arrow"><i class="fas fa-arrow-right"></i></div>
+          </a>
+
+          <a href="https://libertymadison.com/contact/" target="_blank" rel="noopener" class="link-card reveal">
+            <div class="link-card__icon"><i class="fas fa-envelope"></i></div>
+            <div class="link-card__content">
+              <h3 class="link-card__title">Connect</h3>
+              <p class="link-card__desc">Press inquiries, partnerships, booking</p>
+            </div>
+            <div class="link-card__arrow"><i class="fas fa-arrow-right"></i></div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="section__container">
+        <div class="about__layout">
+          <div class="about__visual reveal">
+            <div class="about__image-frame">
+              <img src="images/libertymadison-9.jpg" alt="Liberty Madison portrait" class="about__photo" loading="lazy">
+              <div class="about__image-border"></div>
+            </div>
+          </div>
+          <div class="about__text">
+            <span class="section__number reveal">02</span>
+            <h2 class="section__title reveal">About</h2>
+            <div class="about__bio">
+              <p class="reveal">Liberty Madison is <em>#ThatTechGirl</em> &mdash; dubbed the Oprah of Silicon Valley by tech legend Tim Draper. As a tech journalist, host, and founder, Liberty brings technology to life for millennials and beyond, making complex innovations accessible and exciting.</p>
+              <p class="reveal">Founder of the <em>Podcast Press Association</em>, Liberty pioneered press training and credentials for podcasters, elevating the medium to mainstream journalism. She also founded <em>The Proptech House</em>, the first PropTech-focused event at SXSW, cementing her status as a tech industry tastemaker.</p>
+              <p class="reveal">A Black woman in tech who unabashedly loves country music, she teaches line dancing classes in Silicon Valley and hosts Culture House events. She's not just Black Tech Royalty &mdash; she's redefining what tech leadership looks like, one authentic moment at a time.</p>
+              <p class="reveal">Tech. Press. No Limits.</p>
+            </div>
+            <div class="about__cta reveal">
+              <a href="https://libertymadison.com/speaking/" target="_blank" rel="noopener" class="btn btn--primary">Book Liberty</a>
+              <a href="https://libertymadison.com/" target="_blank" rel="noopener" class="btn btn--ghost">Visit Website</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL-BLEED QUOTE BREAK -->
+    <section class="quote-break">
+      <div class="quote-break__overlay"></div>
+      <div class="quote-break__content reveal">
+        <span>🎙️</span>
+        <p>they call me the Oprah of Silicon Valley &mdash; I'm just a Black woman who loves tech and country music.</p>
+      </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section class="connect" id="connect">
+      <div class="section__container">
+        <div class="section__header section__header--center">
+          <span class="section__number reveal">03</span>
+          <h2 class="section__title section__title--large reveal">Let's<br>Connect</h2>
+          <p class="section__subtitle reveal">Find me everywhere that matters.</p>
+        </div>
+        <div class="connect__grid">
+          <a href="https://instagram.com/libertymadison" target="_blank" rel="noopener" class="connect-card reveal">
+            <i class="fab fa-instagram connect-card__icon"></i>
+            <span class="connect-card__name">Instagram</span>
+            <span class="connect-card__handle">@libertymadison</span>
+          </a>
+          <a href="https://x.com/libertymadison" target="_blank" rel="noopener" class="connect-card reveal">
+            <i class="fab fa-x-twitter connect-card__icon"></i>
+            <span class="connect-card__name">X / Twitter</span>
+            <span class="connect-card__handle">@libertymadison</span>
+          </a>
+          <a href="https://youtube.com/LibertyMadison" target="_blank" rel="noopener" class="connect-card reveal">
+            <i class="fab fa-youtube connect-card__icon"></i>
+            <span class="connect-card__name">YouTube</span>
+            <span class="connect-card__handle">Liberty Madison</span>
+          </a>
+          <a href="https://linkedin.com/in/libertymadison" target="_blank" rel="noopener" class="connect-card reveal">
+            <i class="fab fa-linkedin-in connect-card__icon"></i>
+            <span class="connect-card__name">LinkedIn</span>
+            <span class="connect-card__handle">libertymadison</span>
+          </a>
+          <a href="https://tiktok.com/@libertymadison" target="_blank" rel="noopener" class="connect-card reveal">
+            <i class="fab fa-tiktok connect-card__icon"></i>
+            <span class="connect-card__name">TikTok</span>
+            <span class="connect-card__handle">@libertymadison</span>
+          </a>
+          <a href="https://libertymadison.com/" target="_blank" rel="noopener" class="connect-card reveal">
+            <i class="fas fa-globe connect-card__icon"></i>
+            <span class="connect-card__name">Website</span>
+            <span class="connect-card__handle">libertymadison.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>LIBERTY MADISON</span><span>🎙️</span>
+        <span>TECH</span><span>🎙️</span>
+        <span>PRESS</span><span>🎙️</span>
+        <span>PROPTECH</span><span>🎙️</span>
+        <span>LIBERTY MADISON</span><span>🎙️</span>
+        <span>TECH</span><span>🎙️</span>
+        <span>PRESS</span><span>🎙️</span>
+        <span>PROPTECH</span><span>🎙️</span>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__icon">🎙️</span>
+          <span class="footer__name">LIBERTY MADISON</span>
+        </div>
+        <div class="footer__socials">
+          <a href="https://instagram.com/libertymadison" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/libertymadison" target="_blank" rel="noopener" aria-label="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://youtube.com/LibertyMadison" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://linkedin.com/in/libertymadison" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://tiktok.com/@libertymadison" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Liberty Madison. All rights reserved.</p>
+        <p class="footer__credit">Crafted with 🎙️ by <a href="https://bigpoppacode.io" target="_blank" rel="noopener">@bigpoppacode</a></p>
+      </div>
+    </div>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "liberty-madison",
+  "version": "1.0.0",
+  "description": "Premium dark luxury website for Liberty Madison — Tech · Press · PropTech",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
